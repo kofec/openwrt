@@ -6,7 +6,7 @@ Branches:
 | Branch | Based on | What it is |
 |---|---|---|
 | `openwrt-19.07` (this one, default) | upstream `openwrt-19.07` | 19.07 kept buildable for old 4 MB flash / 32 MB RAM routers |
-| [`wetek-play-25.12`](https://github.com/kofec/openwrt/tree/wetek-play-25.12) | upstream `openwrt-25.12` | new `meson` target for the WeTek Play 1 (Amlogic Meson6) |
+| [`openwrt-25.12-wetek-play`](https://github.com/kofec/openwrt/tree/openwrt-25.12-wetek-play) | upstream `openwrt-25.12` | new `meson` target for the WeTek Play 1 (Amlogic Meson6) |
 
 OpenWrt 19.07 is end of life. Newer releases no longer fit the 4/32 MB
 TP-Link boards (TL-WR740N, TL-WR741ND, TL-WR841N) that are still in use
