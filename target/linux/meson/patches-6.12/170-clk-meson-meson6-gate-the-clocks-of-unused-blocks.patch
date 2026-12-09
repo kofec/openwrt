@@ -19,7 +19,7 @@ Signed-off-by: Michal <kofec@poczta.fm>
 ---
 --- a/drivers/clk/meson/meson6.c
 +++ b/drivers/clk/meson/meson6.c
-@@ -593,7 +593,6 @@
+@@ -631,7 +631,6 @@ static struct notifier_block meson6_cpu_
  
  static MESON6_GATE(meson6_i2c, HHI_GCLK_MPEG0, 9);
  static MESON6_GATE(meson6_sar_adc, HHI_GCLK_MPEG0, 10);
@@ -27,7 +27,7 @@ Signed-off-by: Michal <kofec@poczta.fm>
  static MESON6_GATE(meson6_uart0, HHI_GCLK_MPEG0, 13);
  static MESON6_GATE(meson6_sdio, HHI_GCLK_MPEG0, 17);
  static MESON6_GATE(meson6_eth, HHI_GCLK_MPEG1, 3);
-@@ -607,6 +606,46 @@
+@@ -645,6 +644,46 @@ static MESON6_GATE(meson6_usb0_ddr_bridg
  static MESON6_GATE(meson6_uart2, HHI_GCLK_MPEG2, 15);
  
  /*
@@ -74,7 +74,7 @@ Signed-off-by: Michal <kofec@poczta.fm>
   * CLK_OUT3 on GPIOX_12. The vendor kernel selects the source with bit 22,
   * sets the divider (bits 18:13) to 0 and enables the output with bit 21 to
   * get the 32kHz low power clock of the Wi-Fi module. The source is not
-@@ -1966,7 +2005,19 @@
+@@ -2004,7 +2043,19 @@ static struct clk_hw *meson6_internal_hw
  	&meson6_mpll0_div.hw,
  	&meson6_mpll1_div.hw,
  	&meson6_mpll2_div.hw,
@@ -95,7 +95,7 @@ Signed-off-by: Michal <kofec@poczta.fm>
  };
  
  static struct clk_hw *meson6_hw_clks[] = {
-@@ -2163,6 +2214,19 @@
+@@ -2201,6 +2252,19 @@ static struct clk_regmap *const meson6_c
  	&meson6_vdec_1_sel,
  	&meson6_vdec_1_div,
  	&meson6_vdec_1,
