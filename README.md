@@ -146,6 +146,13 @@ Target `target/linux/meson`:
 - SD card image (`sdcard.img.gz`) and `sysupgrade.img.gz` with metadata,
   `platform.sh` for sysupgrade that keeps the configuration backup on the
   FAT partition
+- `/usr/sbin/resize_rootfs.sh` (also in the `bcm27xx` base-files): grows
+  the rootfs partition to the end of a larger card, saves the
+  configuration to the FAT partition, marks the overlay with `jffs2mark`
+  and reboots, so `mount_root` formats f2fs over the whole partition;
+  `-n` only prints what it would do. A sysupgrade on a grown card writes
+  the whole card again (different partition layout), after which the
+  script has to be run once more
 - network defaults for a box plugged into an existing LAN: `eth0` is a
   DHCP client, no DHCP server, no failsafe IP in preinit
 - Ethernet MAC set in preinit, Wi-Fi NVRAM for the AP6210
